@@ -1,0 +1,81 @@
+{
+ "outings": 9653,
+ "pitchers": 396,
+ "alerts": 169,
+ "early_warning_3_30_days": {
+  "risk_with_alert": 0.213,
+  "risk_without_alert": 0.12,
+  "relative_risk": 1.77,
+  "ci": [
+   1.15,
+   2.4
+  ],
+  "label": "NOT CONFIRMED"
+ },
+ "same_outing_0_2_days": {
+  "risk_with_alert": 0.124,
+  "risk_without_alert": 0.019,
+  "relative_risk": 6.44,
+  "ci": [
+   3.7,
+   9.81
+  ]
+ },
+ "recall": {
+  "il_placements_with_outing_before": 347,
+  "preceded_by_alert": 27,
+  "share": 0.078
+ },
+ "exploratory_thresholds": {
+  "1.0 mph": {
+   "alerts": 606,
+   "relative_risk": 1.36
+  },
+  "2.0 mph": {
+   "alerts": 46,
+   "relative_risk": 2.15
+  },
+  "2.5 mph": {
+   "alerts": 13,
+   "relative_risk": 1.9
+  }
+ },
+ "risk_by_drop": [
+  {
+   "bin": "≤ -2.5",
+   "outings": 13,
+   "risk_3_30": 0.231,
+   "risk_0_2": 0.308
+  },
+  {
+   "bin": "-2.5 to -1.5",
+   "outings": 156,
+   "risk_3_30": 0.212,
+   "risk_0_2": 0.109
+  },
+  {
+   "bin": "-1.5 to -1.0",
+   "outings": 437,
+   "risk_3_30": 0.142,
+   "risk_0_2": 0.053
+  },
+  {
+   "bin": "-1.0 to -0.5",
+   "outings": 1326,
+   "risk_3_30": 0.133,
+   "risk_0_2": 0.025
+  },
+  {
+   "bin": "-0.5 to +0.5",
+   "outings": 5237,
+   "risk_3_30": 0.121,
+   "risk_0_2": 0.018
+  },
+  {
+   "bin": "> +0.5",
+   "outings": 2484,
+   "risk_3_30": 0.106,
+   "risk_0_2": 0.012
+  }
+ ]
+}
